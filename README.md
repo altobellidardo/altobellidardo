@@ -1,11 +1,3 @@
-# Dardo Altobelli - Fullstack WEB Developer
+# Dardo Altobelli
 
-Working on:
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=altobellidardo&repo=changas&theme=react&)](https://github.com/altobellidardo/changas)
-
-## GitHub stats
-
-[![Github stats](https://github-readme-stats-eight-theta.vercel.app/api?username=altobellidardo&show_icons=true&theme=react&include_all_commits=true&count_private=true)](https://github.com/altobellidardo)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=altobellidardo&layout=donut&theme=react&langs_count=8)](https://github.com/altobellidardo)
+![GIF](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGlydnBhZHNncHVzZG0zMWFlNnZqZmR6ejFzcjl1YTh1N3F6anJkbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QHE5gWI0QjqF2/giphy.gif)
